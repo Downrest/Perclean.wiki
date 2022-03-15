@@ -2,7 +2,7 @@
 # PERCLEAN - v2.5
 In this wiki, you'll be seeing documentation about Perclean's functions and effects.
 
-## FUNCTIONS
+## > FUNCTIONS
 ### EnableLowQuality()
 A function where you can enable/toggle specific effects that Perclean has to offer.
 
@@ -21,7 +21,7 @@ local p = require(workspace.PercleanModule)
 p.DisableLowQuality("lighting")
 ```
 
-## EFFECTS
+## > EFFECTS
 ### CastShadow
 When enabled, disables all part instances' *(parts, unions, wedges...)* [CastShadow](https://developer.roblox.com/en-us/api-reference/property/BasePart/CastShadow) property.
 
