@@ -50,7 +50,7 @@ p.EnableLowQuality("partrendering")
 ```
 
 ## RenderDistance
-When enabled, adds a render distance system where all 
+When enabled, adds a render distance system where all parts out of distance will be invisible and won't render.
 
 ```lua
 local p = require(workspace.PercleanModule)
